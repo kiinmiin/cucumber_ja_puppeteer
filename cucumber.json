@@ -1,0 +1,8 @@
+{
+	"default": {
+		"require": ["step_definitions/**/*.js"],
+		"formatOptions": {
+			"snippetInterface": "synchronous"
+		}
+	}
+}
